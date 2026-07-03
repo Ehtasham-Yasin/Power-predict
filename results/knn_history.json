@@ -1,0 +1,112 @@
+[
+  {
+    "trial": 0,
+    "cfg": {
+      "n_neighbors": 75,
+      "weights": "distance",
+      "p": 2
+    },
+    "cv_mae": 2104.3090609387236,
+    "cv_std": 22.17421883338749,
+    "fit_seconds": 19.958167552947998
+  },
+  {
+    "trial": 1,
+    "cfg": {
+      "n_neighbors": 10,
+      "weights": "uniform",
+      "p": 1
+    },
+    "cv_mae": 2004.4591895147473,
+    "cv_std": 24.902735262318895,
+    "fit_seconds": 91.90718078613281
+  },
+  {
+    "trial": 2,
+    "cfg": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "p": 1
+    },
+    "cv_mae": 1716.653112838203,
+    "cv_std": 16.403375553578996,
+    "fit_seconds": 93.47795867919922
+  },
+  {
+    "trial": 3,
+    "cfg": {
+      "n_neighbors": 50,
+      "weights": "distance",
+      "p": 2
+    },
+    "cv_mae": 2051.5855202436323,
+    "cv_std": 21.022639468296134,
+    "fit_seconds": 19.67497491836548
+  },
+  {
+    "trial": 4,
+    "cfg": {
+      "n_neighbors": 30,
+      "weights": "distance",
+      "p": 2
+    },
+    "cv_mae": 1977.4351799765925,
+    "cv_std": 17.177049795109756,
+    "fit_seconds": 20.01541566848755
+  },
+  {
+    "trial": 5,
+    "cfg": {
+      "n_neighbors": 50,
+      "weights": "distance",
+      "p": 2
+    },
+    "cv_mae": 2051.5855202436323,
+    "cv_std": 21.022639468296134,
+    "fit_seconds": 20.477028846740723
+  },
+  {
+    "trial": 6,
+    "cfg": {
+      "n_neighbors": 30,
+      "weights": "distance",
+      "p": 1
+    },
+    "cv_mae": 1878.982416294905,
+    "cv_std": 21.9637271437091,
+    "fit_seconds": 93.00992488861084
+  },
+  {
+    "trial": 7,
+    "cfg": {
+      "n_neighbors": 50,
+      "weights": "distance",
+      "p": 1
+    },
+    "cv_mae": 1973.52280243116,
+    "cv_std": 24.39361762599587,
+    "fit_seconds": 92.68501687049866
+  },
+  {
+    "trial": 8,
+    "cfg": {
+      "n_neighbors": 20,
+      "weights": "distance",
+      "p": 2
+    },
+    "cv_mae": 1908.0344647588354,
+    "cv_std": 14.002736064020143,
+    "fit_seconds": 19.68440842628479
+  },
+  {
+    "trial": 9,
+    "cfg": {
+      "n_neighbors": 5,
+      "weights": "distance",
+      "p": 2
+    },
+    "cv_mae": 1642.6256349864877,
+    "cv_std": 22.419835847301457,
+    "fit_seconds": 20.339985370635986
+  }
+]
